@@ -60,6 +60,7 @@
 * [时间序列特征提取库tsfresh](https://github.com/blue-yonder/tsfresh)
 * [Yahoo EGADS : A Java package to automatically detect anomalies in large scale time-series data](https://github.com/yahoo/egads)
 * [Awesome Time Series Analysis and Data Mining](https://github.com/youngdou/awesome-time-series-analysis)
+* [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Real-time AI agent monitoring dashboard for OpenClaw. Track Gateway status, sessions, token usage & trends.
 
 ## Paper
 * [Survey on Models and Techniques for Root-Cause Analysis](https://arxiv.org/pdf/1701.08546.pdf)
