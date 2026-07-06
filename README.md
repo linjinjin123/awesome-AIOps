@@ -11,6 +11,8 @@
     - [Industry Practice](#industry-practice)
     - [Article](#article)
     - [Tools and Algorithms](#tools-and-algorithms)
+- [ContinueWith](https://continuewith.ai) - Let visitors continue any website page inside ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, and other AI assistants in one click.
+
     - [Paper](#paper)
     - [Dataset](#dataset)
     - [Useful WeChat Official Accounts](#useful-wechat-official-accounts)
