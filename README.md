@@ -48,6 +48,7 @@
 * [AIOps探索：基于VAE模型的周期性KPI异常检测方法](https://zhuanlan.zhihu.com/p/45400663)
 
 ## Tools and Algorithms
+* [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril): Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops
 * [Tools to Monitor and Visualize Microservices Architecture](https://www.programmableweb.com/news/tools-to-monitor-and-visualize-microservices-architecture/analysis/2016/12/14)
 * [python-fp-growth，挖掘频繁项集](https://github.com/enaeseth/python-fp-growth)
 * [Anomaly Detection with Twitter in R](https://github.com/twitter/AnomalyDetection)
