@@ -60,6 +60,7 @@
 * [时间序列特征提取库tsfresh](https://github.com/blue-yonder/tsfresh)
 * [Yahoo EGADS : A Java package to automatically detect anomalies in large scale time-series data](https://github.com/yahoo/egads)
 * [Awesome Time Series Analysis and Data Mining](https://github.com/youngdou/awesome-time-series-analysis)
+* [PySAD: A Python framework for anomaly detection on streaming data](https://github.com/selimfirat/pysad)
 
 ## Paper
 * [Survey on Models and Techniques for Root-Cause Analysis](https://arxiv.org/pdf/1701.08546.pdf)
